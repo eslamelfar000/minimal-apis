@@ -5,7 +5,7 @@
 const nextConfig = {
   env: {
     DEV_API: 'http://localhost:7272',
-    PRODUCTION_API: 'https://api-dev-minimal-v700.pages.dev',
+    PRODUCTION_API: 'https://minimal-apis.vercel.app',
   },
 };
 
